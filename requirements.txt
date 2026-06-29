@@ -1,0 +1,17 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+langgraph==0.2.62
+langgraph-checkpoint-sqlite==2.0.1
+langchain==0.3.14
+langchain-core==0.3.29
+langchain-ollama==0.2.2
+langsmith==0.2.10
+requests==2.32.3
+python-dotenv==1.0.1
+bandit==1.8.0
+detect-secrets==1.5.0
+pylint==3.3.2
+radon==6.0.1
+streamlit==1.41.1
+pandas==2.2.3
+pytest==8.3.4
